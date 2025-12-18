@@ -1,0 +1,10 @@
+python-dotenv
+openai
+langchain
+langchain-openai
+langchain_community
+langchain-chroma
+chromadb
+pypdf
+gradio
+pymupdf
